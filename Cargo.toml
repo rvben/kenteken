@@ -21,7 +21,7 @@ name = "kenteken"
 path = "src/main.rs"
 
 [dependencies]
-clap = { version = "4.6.9", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 clap_complete = "4.6.12"
 reqwest = { version = "0.12.28", default-features = false, features = [
     "blocking",
@@ -29,7 +29,7 @@ reqwest = { version = "0.12.28", default-features = false, features = [
     "rustls-tls",
 ] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = { version = "1.0.154", features = ["preserve_order"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
 serde_norway = "0.9.42"
 thiserror = "2.0.21"
 
